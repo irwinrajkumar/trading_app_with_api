@@ -1,0 +1,39 @@
+name: multi_asset_trading
+description: Multi-Asset Trading Application with Live API Integration
+publish_to: 'none'
+version: 2.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: '>=3.10.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  fl_chart: ^0.68.0
+  flutter_riverpod: ^2.5.1
+  shared_preferences: ^2.2.3
+  intl: ^0.19.0
+  http: ^1.2.1
+  cached_network_image: ^3.3.1
+  shimmer: ^3.0.0
+  font_awesome_flutter: ^10.7.0
+  percent_indicator: ^4.2.3
+  flutter_animate: ^4.5.0
+  connectivity_plus: ^6.0.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  riverpod_generator: ^2.4.0
+  build_runner: ^2.4.9
+  riverpod_lint: ^2.3.10
+  custom_lint: ^0.6.4
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/animations/
